@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=200&section=header&text=Jayant%20Bhandari&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20Computer%20Vision%20%7C%20Document%20Intelligence%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=17" width="100%" alt="Jayant Bhandari Banner" />
+<img src="assets/header.svg" width="100%" alt="Jayant Bhandari Banner" />
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/jayantbhandari1">
@@ -125,11 +125,11 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jayantbhandari1&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&include_all_commits=true&count_private=true" alt="Jayant's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayantbhandari1&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" />
+<img height="185" src="assets/stats.svg" alt="Jayant's GitHub Stats" />
+<img height="185" src="assets/top-langs.svg" alt="Top Languages" />
 
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="assets/footer.svg" width="100%" alt="Footer Wave" />
 </div>
