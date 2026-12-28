@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=200&section=header&text=Jayant%20Bhandari&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Computer%20Vision%20%E2%80%A2%20Document%20Intelligence%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=60&descSize=17" width="100%" alt="Jayant Bhandari Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=200&section=header&text=Jayant%20Bhandari&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20Computer%20Vision%20%7C%20Document%20Intelligence%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=17" width="100%" alt="Jayant Bhandari Banner" />
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/jayantbhandari1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+AI+%26+Computer+Vision+Applications;Document+Intelligence+%26+Handwriting+OCR;Full-Stack+Web+Apps+with+Python+%26+React;Shipping+Tested%2C+CPU-Friendly+Tools" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+AI+and+Computer+Vision+Applications;Document+Intelligence+and+Handwriting+OCR;Full-Stack+Web+Apps+with+Python+and+React;Shipping+Tested%2C+CPU-Friendly+Tools" alt="Typing SVG" />
 </a>
 
 <br />
