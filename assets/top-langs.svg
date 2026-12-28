@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="185" viewBox="0 0 440 185" role="img" aria-label="Top Languages">
+  <defs>
+    <linearGradient id="langBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="26" y="68" width="388" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+  <rect x="0.75" y="0.75" width="438.5" height="183.5" rx="12" fill="url(#langBg)" stroke="#334155" stroke-width="1.5"/>
+  <text x="26" y="38" fill="#38bdf8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Top Languages</text>
+  <line x1="26" y1="52" x2="414" y2="52" stroke="#334155" stroke-width="1"/>
+
+  <g clip-path="url(#barClip)">
+    <rect x="26" y="68" width="247.6" height="12" fill="#3572A5"/>
+    <rect x="273.6" y="68" width="135.7" height="12" fill="#f1e05a"/>
+    <rect x="409.3" y="68" width="2.8" height="12" fill="#8b5cf6"/>
+    <rect x="412.1" y="68" width="1.0" height="12" fill="#DA5B0B"/>
+    <rect x="413.1" y="68" width="0.9" height="12" fill="#64748b"/>
+  </g>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13">
+    <circle cx="34" cy="109" r="5" fill="#3572A5"/>
+    <text x="46" y="113" fill="#e2e8f0" font-weight="600">Python</text>
+    <text x="198" y="113" text-anchor="end" fill="#94a3b8">63.8%</text>
+
+    <circle cx="234" cy="109" r="5" fill="#f1e05a"/>
+    <text x="246" y="113" fill="#e2e8f0" font-weight="600">JavaScript</text>
+    <text x="412" y="113" text-anchor="end" fill="#94a3b8">35.0%</text>
+
+    <circle cx="34" cy="136" r="5" fill="#8b5cf6"/>
+    <text x="46" y="140" fill="#e2e8f0" font-weight="600">CSS</text>
+    <text x="198" y="140" text-anchor="end" fill="#94a3b8">0.7%</text>
+
+    <circle cx="234" cy="136" r="5" fill="#DA5B0B"/>
+    <text x="246" y="140" fill="#e2e8f0" font-weight="600">Jupyter</text>
+    <text x="412" y="140" text-anchor="end" fill="#94a3b8">0.3%</text>
+
+    <circle cx="34" cy="163" r="5" fill="#64748b"/>
+    <text x="46" y="167" fill="#cbd5e1" font-weight="500">Other (HTML, Docker, Bat)</text>
+    <text x="412" y="167" text-anchor="end" fill="#94a3b8">0.2%</text>
+  </g>
+</svg>
