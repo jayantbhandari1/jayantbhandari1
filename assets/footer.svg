@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="fw2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,48 C200,8 400,72 620,34 C840,-4 1030,58 1200,26 L1200,110 L0,110 Z" fill="url(#fw2)"/>
+  <path d="M0,58 C220,20 420,82 640,46 C860,10 1040,68 1200,40 L1200,110 L0,110 Z" fill="url(#fbg)"/>
+  <text x="600" y="88" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" opacity="0.9">Thanks for visiting  •  github.com/jayantbhandari1</text>
+</svg>
